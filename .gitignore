@@ -42,11 +42,7 @@ coverage/
 # ------------------------------------------------------------------------------
 # 6. Environment & Secret Credentials (CRITICAL SECURITY)
 # ------------------------------------------------------------------------------
-.env
 .env*.local
-.env.development
-.env.test
-.env.production
 *.pem
 *.key
 *.crt
@@ -80,7 +76,6 @@ desktop.ini
 .idea/
 *.swp
 *.swo
-.vscode/*
 !.vscode/extensions.json
 
 # ------------------------------------------------------------------------------
@@ -98,5 +93,5 @@ temp/
 test-reports/
 
 .vercel
-.env*
 !.env.example
+config.bat

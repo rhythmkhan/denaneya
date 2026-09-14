@@ -17,7 +17,7 @@
     }
   },
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "clean": "rimraf dist coverage",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",

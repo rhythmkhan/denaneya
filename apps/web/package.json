@@ -5,9 +5,9 @@
   "description": "DenaNeya Web Application: Marketing, Docs, Hosted Checkout, Merchant & Admin Dashboard, REST API",
   "type": "module",
   "scripts": {
-    "dev": "next dev --port 3000",
-    "build": "next build",
-    "start": "next start --port 3000",
+    "dev": "node init && next dev --port 3000",
+    "build": "node init && next build",
+    "start": "node init && next start --port 3000",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
